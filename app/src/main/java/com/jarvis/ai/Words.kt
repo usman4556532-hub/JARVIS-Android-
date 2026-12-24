@@ -41,8 +41,4 @@ val APP_ALIASES = mapOf(
     "phone" to listOf("فون"),
     "maps" to listOf("میپس", "نقشہ"),
     "play store" to listOf("پلے اسٹور", "پلے سٹور"),
-    "gmail" to listOf("جی میل", "جیمیل"),
-    "telegram" to listOf("ٹیلیگرام", "ٹیلی گرام")
-)
-
-// FILE KHATAM
+    "gmail" to listOf(
